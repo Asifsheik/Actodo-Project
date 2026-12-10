@@ -62,7 +62,7 @@ function Login(props)
                 />
 
 <input 
-                type="text" 
+                type="password" 
                 className="w-52 border-black p-1 bg-transparent border rounded-md" 
                 placeholder="password"
                 onChange={handlePInput}
